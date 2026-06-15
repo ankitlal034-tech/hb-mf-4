@@ -1,0 +1,108 @@
+<index.html>
+<html>
+<head>
+  <title>Happy Birthday Zihao 🎉</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 750px;
+      margin: 60px auto;
+      padding: 30px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      animation: fadeIn 1.2s ease;
+    }
+    h1 {
+      font-size: 45px;
+      margin-bottom: 10px;
+    }
+    h2 {
+      margin-top: 40px;
+      font-size: 28px;
+    }
+    button {
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      background: #ff7b00;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+    button:hover {
+      transform: scale(1.05);
+      background: #ff8f2a;
+    }
+    .hidden {
+      filter: blur(7px);
+      opacity: 0.4;
+      transition: 0.5s;
+    }
+    .hidden.show {
+      filter: blur(0);
+      opacity: 1;
+    }
+    img {
+      width: 90%;
+      max-width: 350px;
+      border-radius: 15px;
+      margin-top: 20px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.1);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Happy Birthday, Zihao 🎉</h1>
+    <p>Another year older… still a certified mamaguevo 😎</p>
+
+    <!-- PHOTO 1 -->
+    <img src="c:\Users\211247\AppData\Local\Packages\Microsoft.ScreenSketch_8wekyb3d8bbwe\TempState\Snips\Screenshot 2026-06-15 203447.png" alt="Zihao Photo">
+
+    <h2>🔥 Secret Message</h2>
+    <p id="secret" class="hidden">
+      Zihao, you absolute mamaguevo.  
+      Thanks for existing, for the chaos, and for being mamaguevo and don't forget me for Anna and rember kevin de bruyne
+    </p>
+    <button onclick="reveal()">Tap to Reveal</button>
+
+    <h2>🤣 Meme of the Day</h2>eeeee
+    <!-- PHOTO 2 -->
+    <img src="c:\Users\211247\AppData\Local\Packages\Microsoft.ScreenSketch_8wekyb3d8bbwe\TempState\Snips\Screenshot 2026-06-15 203639.png" alt="Funny Photo">
+
+    <h2>🎮 Mini Quiz</h2>
+    <p>What is Zihao best at?</p>
+    <button onclick="alert('Correct. Mamaguevo mode: ACTIVATED.')">Being a mamaguevo</button>
+    <button onclick="alert('Wrong. Even sleeping he’s a mamaguevo 😭')">Sleeping</button>
+    <button onclick="alert('Food is life, but still wrong 😂')">Eating</button>
+
+    <h2>🎁 Final Surprise</h2>
+    <a href="https://www.kapwing.com/videos/6a304d441c8bbf8864f728f5" target="_blank">
+      <button>Open Your Surprise</button>
+    </a>
+  </div>
+
+  <script>
+    function reveal() {
+      document.getElementById('secret').classList.add('show');
+    }
+  </script>
+
+</body>
+</html>
+
